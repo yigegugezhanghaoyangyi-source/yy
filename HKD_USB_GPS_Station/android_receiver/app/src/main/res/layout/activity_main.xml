@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="USB 定位接收端 v4.6"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:background="#F3F4F6"
+        android:text="状态: 等待启动（无需无障碍权限、无需悬浮窗权限）"
+        android:textSize="14sp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btn_dev_options"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="1. 打开开发者选项（设模拟位置 + USB调试）"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_toggle_service"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="2. 启动 USB 接收服务 (端口 19888)"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btn_release_mock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="3. 紧急释放模拟定位源（断线时恢复真实GPS）" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="推荐流程：\n1. 数据线连电脑并允许 USB 调试（或开启无线调试）。\n2. 开发者选项将本应用设为【模拟位置信息应用】，点上方按钮 2 启动监听。\n3. 电脑点【锁定起点】→ 打开微信确认蓝点到位并点开跑 → 电脑点【正式起跑】。\n4. 跑够里程自动慢走驻留，提交打卡后再停止；若中途意外拔线，点按钮 3 即可恢复真实 GPS。"
+        android:textSize="13sp"
+        android:lineSpacingExtra="4dp" />
+</LinearLayout>
